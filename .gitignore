@@ -1,0 +1,18 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Docker volumes
+infra/timescaledb/data/
+
+# Node (old project)
+node_modules/
+
+# ML models (too large for git)
+ml_engine/models/*.pkl
+ml_engine/models/*.joblib
+
+# Logs
+*.log
