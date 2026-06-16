@@ -16,3 +16,4 @@ ml_engine/models/*.joblib
 
 # Logs
 *.log
+ml_engine/models/saved/
