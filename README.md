@@ -1,48 +1,19 @@
-\# PIDDS
+![Python](https://img.shields.io/badge/Python-3.11+-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-Active-success)\# PIDDS
 
-\## Predictive Intrusion Detection \& Deception System
+ Predictive Intrusion Detection \& Deception System
 
 
 
 A production-grade network security platform that detects, predicts, and actively deceives attackers across 6 protocols using machine learning and behavioral fingerprinting.
 
-
-
-\---
-
-
-
-\## What makes PIDDS different
-
-
+ What makes PIDDS different
 
 Most IDS tools detect attacks after they happen. PIDDS predicts what an attacker will do next — and deploys honeypots on those exact services before the attacker gets there.
 
 
-
-| Capability | PIDDS | Traditional IDS |
-
-|---|---|---|
-
-| Cross-protocol behavioral fingerprinting | ✅ | ❌ |
-
-| Kill chain stage prediction | ✅ | ❌ |
-
-| Automatic honeypot deployment | ✅ | ❌ |
-
-| ML anomaly scoring | ✅ | Partial |
-
-| Federated threat intelligence | ✅ | ❌ |
-
-| Explainable alerts | ✅ | ❌ |
-
-
-
-\---
-
-
-
-\## Architecture
+Architecture
 
 Network Traffic
 
@@ -147,8 +118,7 @@ Professional dashboard
 \---
 
 
-
-\## Quick Start
+ Quick Start
 
 
 
@@ -221,8 +191,7 @@ PIDDS tracks every IP through these stages in real time and predicts the next mo
 \---
 
 
-
-\## ML Model
+ ML Model
 
 
 
